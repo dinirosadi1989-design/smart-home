@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "mobileApkUrl": "https://github.com/dinirosadi1989-design/smart-home/releases/download/v1.0.1/com.diniproject.smarthome-Signed.apk",
+  "desktopUrl": "https://github.com/dinirosadi1989-design/smart-home/releases/download/v1.0.1/SmartHome-Desktop-Win64.zip",
+  "notes": "Versi 1.0.1: Mode mandiri Android, bebas dummy, dan sinkronisasi penuh Desktop-Mobile-Web."
+}
